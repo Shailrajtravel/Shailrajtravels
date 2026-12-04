@@ -22,11 +22,9 @@ import {
   CheckCircle2,
   Phone,
   ArrowRight,
-  Sparkles,
   ChevronDown,
   Navigation,
   MessageSquare,
-  Compass,
   Route as RouteIcon,
   Users,
   Utensils,
@@ -315,72 +313,64 @@ function AshtavinayakYatraFromPunePage() {
 
         {/* HERO & QUICK WHATSAPP FORM */}
         <section id="introduction" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-12">
-          <div className="bg-gradient-to-br from-brand-mist via-white to-amber-50/40 rounded-3xl p-6 sm:p-8 md:p-12 border border-brand-green/20 shadow-sm">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-              {/* Left Hero Copy + Section 1 Introduction */}
-              <div className="lg:col-span-7 space-y-5">
-                <div className="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-brand-green/10 text-brand-green-dark border border-brand-green/20 text-xs sm:text-sm font-bold">
-                  <Sparkles className="w-3.5 h-3.5 shrink-0" />
-                  <span>All 8 Ganpati Temples • ~680 km Circuit • 2 Days / 1 Night</span>
-                </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            {/* Left Hero Copy + Section 1 Introduction */}
+            <div className="lg:col-span-7 space-y-5">
+              <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-green-dark">
+                All 8 Ganpati Temples • ~680 km Circuit • 2 Days / 1 Night
+              </p>
 
-                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-deep leading-tight">
-                  Ashtavinayak Yatra from Pune –{" "}
-                  <span className="text-brand-green-dark">Complete Tour Package</span>
-                </h1>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-deep leading-tight">
+                Ashtavinayak Yatra from Pune –{" "}
+                <span className="text-brand-green-dark">Complete Tour Package</span>
+              </h1>
 
-                <p className="text-base md:text-lg text-slate-700 leading-relaxed">
-                  Embark on the sacred <strong>Ashtavinayak tour from Pune</strong> across Maharashtra&apos;s eight self-manifested (<em>Swayambhu</em>) Lord Ganesha shrines with <strong>Shailraj Travels</strong>. Designed specifically for families and senior citizens, our <strong>Ashtavinayak darshan from Pune</strong> pairs door-to-door Pune pickup with clean AC vehicles, verified pure-veg dining stops, and stress-free temple coordination.
+              <p className="text-base md:text-lg text-slate-700 leading-relaxed">
+                Embark on the sacred <strong>Ashtavinayak tour from Pune</strong> across Maharashtra&apos;s eight self-manifested (<em>Swayambhu</em>) Lord Ganesha shrines with <strong>Shailraj Travels</strong>. Designed specifically for families and senior citizens, our <strong>Ashtavinayak darshan from Pune</strong> pairs door-to-door Pune pickup with clean AC vehicles, verified pure-veg dining stops, and stress-free temple coordination.
+              </p>
+
+              {/* 1. Introduction to Ashtavinayak Yatra */}
+              <div className="pt-2 space-y-2 border-t border-slate-200">
+                <h2 className="text-xl md:text-2xl font-bold text-brand-blue-deep pt-2">
+                  1. Introduction to Ashtavinayak Yatra
+                </h2>
+                <p className="text-sm md:text-base text-slate-600 leading-relaxed">
+                  The <strong>Ashtavinayak Yatra</strong> (&ldquo;Eight Ganeshas&rdquo;) connects eight ancient Ganpati temples spread across <strong>Pune (5 temples)</strong>, <strong>Raigad (2 temples)</strong>, and <strong>Ahmednagar (1 temple)</strong> districts. According to the <em>Ganesha Purana</em>, pilgrims begin the parikrama at <strong>Shri Mayureshwar (Morgaon)</strong> and visit each shrine to complete the spiritual circuit. Choosing an <strong>Ashtavinayak Yatra by car</strong> from Pune keeps elderly devotees comfortable on rural highways and eliminates exhausting bus waitlists.
                 </p>
-
-                {/* 1. Introduction to Ashtavinayak Yatra Box */}
-                <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs space-y-2.5">
-                  <h2 className="text-base md:text-lg font-bold text-brand-blue-deep flex items-center gap-2">
-                    <Compass className="w-5 h-5 text-brand-green-dark shrink-0" />
-                    1. Introduction to Ashtavinayak Yatra
-                  </h2>
-                  <p className="text-sm text-slate-600 leading-relaxed">
-                    The <strong>Ashtavinayak Yatra</strong> (&ldquo;Eight Ganeshas&rdquo;) connects eight ancient Ganpati temples spread across <strong>Pune (5 temples)</strong>, <strong>Raigad (2 temples)</strong>, and <strong>Ahmednagar (1 temple)</strong> districts. According to the <em>Ganesha Purana</em>, pilgrims begin the parikrama at <strong>Shri Mayureshwar (Morgaon)</strong> and visit each shrine to complete the spiritual circuit. Choosing an <strong>Ashtavinayak Yatra by car</strong> from Pune keeps elderly devotees comfortable on rural highways and eliminates exhausting bus waitlists.
-                  </p>
-                </div>
-
-                {/* Primary Hero CTAs */}
-                <div className="flex flex-wrap items-center gap-3.5 pt-1">
-                  <a
-                    href={quickWhatsAppUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold bg-[#25D366] hover:bg-[#1ebe5a] text-white shadow-lg shadow-emerald-600/20 transition-all"
-                  >
-                    <MessageSquare className="w-4 h-4" />
-                    Book on WhatsApp (+91 97644 13556)
-                  </a>
-                  <a
-                    href="tel:+919764413556"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold bg-brand-blue-deep hover:bg-slate-900 text-white shadow-md transition-all"
-                  >
-                    <Phone className="w-4 h-4" />
-                    Call Booking Desk
-                  </a>
-                </div>
               </div>
 
-              {/* Right Interactive Quick Booking Card */}
-              <div className="lg:col-span-5">
-                <div className="bg-white rounded-2xl border border-slate-200 shadow-xl p-6">
-                  <div className="mb-4 pb-3 border-b border-slate-100 flex items-center justify-between">
-                    <div>
-                      <span className="text-xs font-bold uppercase tracking-wider text-brand-green-dark block">
-                        Instant Quote & Seat Check
-                      </span>
-                      <h2 className="text-lg font-extrabold text-brand-blue-deep">
-                        Book Ashtavinayak Tour Package
-                      </h2>
-                    </div>
-                    <span className="text-xs font-bold bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full">
-                      AC Cars & Urbania
-                    </span>
-                  </div>
+              {/* Primary Hero CTAs */}
+              <div className="flex flex-wrap items-center gap-3.5 pt-2">
+                <a
+                  href={quickWhatsAppUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold bg-[#25D366] hover:bg-[#1ebe5a] text-white shadow-sm transition-all"
+                >
+                  <MessageSquare className="w-4 h-4" />
+                  Book on WhatsApp (+91 97644 13556)
+                </a>
+                <a
+                  href="tel:+919764413556"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold bg-brand-blue-deep hover:bg-slate-900 text-white shadow-sm transition-all"
+                >
+                  <Phone className="w-4 h-4" />
+                  Call Booking Desk
+                </a>
+              </div>
+            </div>
+
+            {/* Right Quick Booking Form */}
+            <div className="lg:col-span-5">
+              <div className="bg-slate-50 rounded-xl border border-slate-200 p-6">
+                <div className="mb-4 pb-3 border-b border-slate-200">
+                  <span className="text-xs font-bold uppercase tracking-wider text-brand-green-dark block">
+                    Instant Quote &amp; Seat Check
+                  </span>
+                  <h2 className="text-lg font-extrabold text-brand-blue-deep mt-0.5">
+                    Book Ashtavinayak Tour Package
+                  </h2>
+                </div>
 
                   <form onSubmit={handleWhatsAppBooking} className="space-y-3.5 text-sm">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -392,7 +382,7 @@ function AshtavinayakYatraFromPunePage() {
                           placeholder="e.g. Rajesh Kulkarni"
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-brand-green outline-none"
+                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                         />
                       </div>
                       <div>
@@ -403,7 +393,7 @@ function AshtavinayakYatraFromPunePage() {
                           placeholder="e.g. 98220 XXXXX"
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-brand-green outline-none"
+                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                         />
                       </div>
                     </div>
@@ -413,7 +403,7 @@ function AshtavinayakYatraFromPunePage() {
                       <select
                         value={formData.vehicle}
                         onChange={(e) => setFormData({ ...formData, vehicle: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-brand-green outline-none"
+                        className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                       >
                         <option>Maruti Dzire AC Sedan (4 Seats) — ₹11,500+</option>
                         <option>Maruti Ertiga AC SUV (6 Seats) — ₹13,800+</option>
@@ -429,7 +419,7 @@ function AshtavinayakYatraFromPunePage() {
                         <select
                           value={formData.duration}
                           onChange={(e) => setFormData({ ...formData, duration: e.target.value })}
-                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-brand-green outline-none"
+                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                         >
                           <option>2 Days / 1 Night (Standard)</option>
                           <option>3 Days / 2 Nights (Senior Pace)</option>
@@ -442,7 +432,7 @@ function AshtavinayakYatraFromPunePage() {
                           type="date"
                           value={formData.travelDate}
                           onChange={(e) => setFormData({ ...formData, travelDate: e.target.value })}
-                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-brand-green outline-none"
+                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                         />
                       </div>
                     </div>
@@ -455,7 +445,7 @@ function AshtavinayakYatraFromPunePage() {
                           placeholder="Hadapsar, Kothrud, Wakad..."
                           value={formData.pickupArea}
                           onChange={(e) => setFormData({ ...formData, pickupArea: e.target.value })}
-                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-brand-green outline-none"
+                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                         />
                       </div>
                       <div>
@@ -466,14 +456,14 @@ function AshtavinayakYatraFromPunePage() {
                           max="30"
                           value={formData.passengers}
                           onChange={(e) => setFormData({ ...formData, passengers: e.target.value })}
-                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-brand-green outline-none"
+                          className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                         />
                       </div>
                     </div>
 
                     <button
                       type="submit"
-                      className="w-full py-3.5 rounded-xl font-bold bg-[#25D366] hover:bg-[#1ebe5a] text-white shadow-md flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                      className="w-full py-3.5 rounded-xl font-bold bg-[#25D366] hover:bg-[#1ebe5a] text-white shadow-sm flex items-center justify-center gap-2 transition-colors cursor-pointer"
                     >
                       <MessageSquare className="w-4 h-4" />
                       Send Inquiry on WhatsApp
@@ -484,7 +474,6 @@ function AshtavinayakYatraFromPunePage() {
                   </form>
                 </div>
               </div>
-            </div>
           </div>
         </section>
 
