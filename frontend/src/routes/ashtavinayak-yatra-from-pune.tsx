@@ -294,7 +294,7 @@ function AshtavinayakYatraFromPunePage() {
         ])}
       />
 
-      <main className="flex-1 pt-24 pb-20">
+      <main className="flex-1 pt-28 sm:pt-32 lg:pt-36 pb-20">
         {/* Breadcrumb */}
         <nav
           aria-label="Breadcrumb"
