@@ -37,7 +37,7 @@ export const Route = createFileRoute("/ashtavinayak-yatra-from-pune")({
     meta: generateSEO({
       title: "Ashtavinayak Yatra from Pune – Complete Tour Package",
       description:
-        "Book Ashtavinayak Yatra from Pune in AC car or Force Urbania. View 8 Ganpati temple distances, 680 km route map, 2-day itinerary & package cost. Book now!",
+        "Book 2 Days / 1 Night Ashtavinayak Yatra from Pune in luxury AC Force Urbania. View 8 Ganpati temples, ~680 km route map, itinerary & package details.",
       canonicalUrl: "https://www.shailrajtravels.com/ashtavinayak-yatra-from-pune",
       ogImage: "https://www.shailrajtravels.com/images/ashtavinayak.jpg",
       ogImageAlt: "Ashtavinayak Yatra from Pune – Complete Tour Package by Shailraj Travels",
@@ -148,45 +148,38 @@ const ROUTE_LEGS = [
 
 const PACKAGE_RATES = [
   {
-    vehicle: "Maruti Suzuki Dzire (AC Sedan)",
-    capacity: "4 Passengers + Driver",
-    twoDayRate: "₹11,500 – ₹12,500",
-    threeDayRate: "₹15,500 – ₹16,500",
-    bestFor: "Couples & nuclear families looking for compact Ashtavinayak Yatra by car.",
+    vehicle: "AC Force Urbania (Group / Per-Seat)",
+    capacity: "Per-Seat Booking",
+    duration: "2 Days / 1 Night",
+    rate: "Contact for Current Seat Offer",
+    bestFor: "Individual yatris, couples & small families joining our scheduled 2D/1N batch from Pune.",
   },
   {
-    vehicle: "Maruti Ertiga (AC SUV)",
-    capacity: "6 Passengers + Driver",
-    twoDayRate: "₹13,800 – ₹14,800",
-    threeDayRate: "₹18,500 – ₹20,000",
-    bestFor: "Family groups seeking luggage carrier, dual AC vents & comfortable suspension.",
+    vehicle: "13-Seater Luxury AC Force Urbania",
+    capacity: "Up to 13 Passengers + Driver",
+    duration: "2 Days / 1 Night",
+    rate: "₹24,000 – ₹28,000 (Charter)",
+    bestFor: "Private family groups seeking full doorstep pickup in Pune with reclining captain seats.",
   },
   {
-    vehicle: "Toyota Innova Crysta",
-    capacity: "6 / 7 Passengers + Driver",
-    twoDayRate: "₹17,500 – ₹19,000",
-    threeDayRate: "₹23,500 – ₹25,500",
-    bestFor: "Elderly parents & executives preferring captain seats and quiet ride quality.",
-  },
-  {
-    vehicle: "13 / 17-Seater AC Force Urbania",
-    capacity: "12–17 Passengers + Driver",
-    twoDayRate: "₹24,000 – ₹28,000",
-    threeDayRate: "₹32,000 – ₹36,000",
-    bestFor: "Joint families & society groups wanting pushback recliners and walk-around aisle.",
+    vehicle: "17-Seater Luxury AC Force Urbania",
+    capacity: "Up to 17 Passengers + Driver",
+    duration: "2 Days / 1 Night",
+    rate: "₹24,000 – ₹28,000 (Charter)",
+    bestFor: "Large joint families, housing societies & senior citizen mandals preferring wide aisle space.",
   },
 ];
 
 const FAQS = [
   {
-    question: "What is the total Pune to Ashtavinayak distance and how many days are required?",
+    question: "What is the total Pune to Ashtavinayak distance and how many days is the tour?",
     answer:
-      "The total road distance for the complete Ashtavinayak darshan from Pune circuit is approximately 650 km to 720 km (standard ~680 km loop), requiring 16 to 18 hours of driving. Most devotees finish it cleanly in 2 Days / 1 Night, while families with senior citizens prefer a relaxed 3-Day pace.",
+      "The total road distance for the complete Ashtavinayak darshan from Pune circuit is approximately 650 km to 720 km (standard ~680 km loop), requiring 16 to 18 hours of driving. Shailraj Travels completes all 8 temples comfortably in our structured 2 Days / 1 Night AC Force Urbania tour package with an overnight halt at Ozar.",
   },
   {
-    question: "What is the cost of an Ashtavinayak tour package from Pune by car?",
+    question: "What vehicle is used for the 2-Day Ashtavinayak tour package from Pune?",
     answer:
-      "A private 2-day Ashtavinayak Yatra by car from Pune starts at ₹11,500 for an AC Dzire Sedan, ₹13,800 for a 6-seater AC Ertiga SUV, ₹17,500 for a Toyota Innova Crysta, and ₹24,000 to ₹28,000 for a 13/17-seater Luxury AC Force Urbania. Shared group departures start at ₹3,111 per person. All cab packages include fuel, FASTag tolls, state taxes, and driver allowance.",
+      "We operate strictly in Luxury AC Force Urbania vans (13 and 17 seater options), available for both per-seat group bookings and full private family charters. A private 2 Days / 1 Night AC Force Urbania charter ranges from ₹24,000 to ₹28,000 covering fuel, FASTag tolls, state taxes, and driver allowance.",
   },
   {
     question: "What is the sequence of all 8 Ganpati temples in Ashtavinayak Yatra?",
@@ -194,9 +187,9 @@ const FAQS = [
       "According to the Ganesha Purana, the traditional sequence is: 1. Mayureshwar (Morgaon), 2. Siddhivinayak (Siddhatek), 3. Ballaleshwar (Pali), 4. Varadvinayak (Mahad), 5. Chintamani (Theur), 6. Girijatmaj (Lenyadri), 7. Vighnahar (Ozar), and 8. Mahaganapati (Ranjangaon), concluding with a final thanksgiving prayer at Morgaon.",
   },
   {
-    question: "Why is Ashtavinayak Yatra by car better than bus tours?",
+    question: "Why choose AC Force Urbania over an Ashtavinayak Yatra by car or regular bus?",
     answer:
-      "Booking a private Ashtavinayak Yatra by car gives you 05:30 AM doorstep pickup in Pune, clean restaurant & washroom breaks at your convenience, early morning access to Lenyadri before the afternoon sun heats the stone stairs, and zero rigid group waiting.",
+      "Many families searching for an Ashtavinayak Yatra by car find small sedans cramped on a 680 km circuit. Our Luxury AC Force Urbania gives your entire family individual pushback recliners, individual AC vents, USB charging, high-roof stand-up headroom, and smooth air suspension for zero highway fatigue.",
   },
   {
     question: "Are doli or palanquin services available at Lenyadri for senior citizens?",
@@ -206,7 +199,7 @@ const FAQS = [
   {
     question: "Which areas in Pune do Shailraj Travels pickups cover?",
     answer:
-      "We offer punctual door-to-door pickups across all of Pune and PCMC including Hadapsar, Manjri Budruk, Kothrud, Viman Nagar, Kharadi, Swargate, Shivajinagar, Wakad, Hinjewadi, Baner, Katraj, and Pimpri-Chinchwad.",
+      "We offer punctual pickups across all of Pune and PCMC including Hadapsar, Manjri Budruk, Kothrud, Viman Nagar, Kharadi, Swargate, Shivajinagar, Wakad, Hinjewadi, Baner, Katraj, and Pimpri-Chinchwad.",
   },
 ];
 
@@ -218,8 +211,8 @@ function AshtavinayakYatraFromPunePage() {
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
-    vehicle: "Innova Crysta (6/7 Seater)",
-    duration: "2 Days / 1 Night (Standard)",
+    vehicle: "Luxury AC Force Urbania (Per-Seat Booking)",
+    duration: "2 Days / 1 Night Package",
     pickupArea: "",
     travelDate: "",
     passengers: "4",
@@ -228,28 +221,28 @@ function AshtavinayakYatraFromPunePage() {
   const handleWhatsAppBooking = (e: React.FormEvent) => {
     e.preventDefault();
     const msg = [
-      "*Ashtavinayak Yatra from Pune – Tour Package Inquiry*",
+      "*Ashtavinayak Yatra from Pune (2D / 1N Force Urbania) – Tour Inquiry*",
       `*Name:* ${formData.name || "Devotee"}`,
       `*Phone:* ${formData.phone || "Not shared"}`,
-      `*Preferred Vehicle:* ${formData.vehicle}`,
-      `*Plan:* ${formData.duration}`,
+      `*Vehicle:* ${formData.vehicle}`,
+      `*Package:* ${formData.duration}`,
       `*Pune Pickup:* ${formData.pickupArea || "To be confirmed"}`,
       `*Travel Date:* ${formData.travelDate || "Flexible"}`,
-      `*Passengers:* ${formData.passengers}`,
-      "_Please share final Ashtavinayak package quote & availability._",
+      `*Yatris:* ${formData.passengers}`,
+      "_Please share 2D/1N Force Urbania Ashtavinayak package quote & seat availability._",
     ].join("%0A");
     window.open(`https://wa.me/919764413556?text=${msg}`, "_blank", "noopener,noreferrer");
   };
 
   const quickWhatsAppUrl =
-    "https://wa.me/919764413556?text=Hi%20Shailraj%20Travels,%20I%20want%20to%20book%20the%20Ashtavinayak%20Yatra%20from%20Pune%20tour%20package.%20Please%20share%20rates%20and%20availability.";
+    "https://wa.me/919764413556?text=Hi%20Shailraj%20Travels,%20I%20want%20to%20book%20the%202%20Days%201%20Night%20Ashtavinayak%20Yatra%20from%20Pune%20in%20Force%20Urbania.%20Please%20share%20rates%20and%20availability.";
 
   const touristTripSchema = {
     "@context": "https://schema.org",
     "@type": "TouristTrip",
     name: "Ashtavinayak Yatra from Pune – Complete Tour Package",
     description:
-      "Complete 2-day and 3-day Ashtavinayak Darshan tour package from Pune covering all 8 Swayambhu Ganpati temples (~680 km) by AC car, Innova Crysta, and Force Urbania.",
+      "Complete 2 Days / 1 Night Ashtavinayak Darshan tour package from Pune covering all 8 Swayambhu Ganpati temples (~680 km) in Luxury AC Force Urbania.",
     touristType: ["Pilgrims", "Families", "Senior Citizens"],
     provider: {
       "@type": "TravelAgency",
@@ -269,9 +262,9 @@ function AshtavinayakYatraFromPunePage() {
     offers: {
       "@type": "AggregateOffer",
       priceCurrency: "INR",
-      lowPrice: "3111",
-      highPrice: "36000",
-      offerCount: "5",
+      lowPrice: "24000",
+      highPrice: "28000",
+      offerCount: "2",
       availability: "https://schema.org/InStock",
       url: "https://www.shailrajtravels.com/ashtavinayak-yatra-from-pune",
     },
@@ -317,7 +310,7 @@ function AshtavinayakYatraFromPunePage() {
             {/* Left Hero Copy + Section 1 Introduction */}
             <div className="lg:col-span-7 space-y-5">
               <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-green-dark">
-                All 8 Ganpati Temples • ~680 km Circuit • 2 Days / 1 Night
+                All 8 Ganpati Temples • ~680 km Circuit • 2 Days / 1 Night • AC Force Urbania
               </p>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue-deep leading-tight">
@@ -326,7 +319,7 @@ function AshtavinayakYatraFromPunePage() {
               </h1>
 
               <p className="text-base md:text-lg text-slate-700 leading-relaxed">
-                Embark on the sacred <strong>Ashtavinayak tour from Pune</strong> across Maharashtra&apos;s eight self-manifested (<em>Swayambhu</em>) Lord Ganesha shrines with <strong>Shailraj Travels</strong>. Designed specifically for families and senior citizens, our <strong>Ashtavinayak darshan from Pune</strong> pairs door-to-door Pune pickup with clean AC vehicles, verified pure-veg dining stops, and stress-free temple coordination.
+                Embark on the sacred <strong>Ashtavinayak tour from Pune</strong> across Maharashtra&apos;s eight self-manifested (<em>Swayambhu</em>) Lord Ganesha shrines with <strong>Shailraj Travels</strong>. Conducted strictly as a curated <strong>2 Days / 1 Night Luxury AC Force Urbania tour</strong>, our <strong>Ashtavinayak darshan from Pune</strong> delivers pushback recliner comfort, verified pure-veg dining stops, and seamless temple coordination for families and senior citizens.
               </p>
 
               {/* 1. Introduction to Ashtavinayak Yatra */}
@@ -399,31 +392,27 @@ function AshtavinayakYatraFromPunePage() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-semibold text-slate-600 mb-1">Select Vehicle</label>
+                      <label className="block text-xs font-semibold text-slate-600 mb-1">Tour Vehicle</label>
                       <select
                         value={formData.vehicle}
                         onChange={(e) => setFormData({ ...formData, vehicle: e.target.value })}
                         className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                       >
-                        <option>Maruti Dzire AC Sedan (4 Seats) — ₹11,500+</option>
-                        <option>Maruti Ertiga AC SUV (6 Seats) — ₹13,800+</option>
-                        <option>Toyota Innova Crysta (6/7 Seats) — ₹17,500+</option>
-                        <option>13/17-Seater AC Force Urbania — ₹24,000+</option>
-                        <option>Per-Seat Group Tour — From ₹3,111/person</option>
+                        <option>Luxury AC Force Urbania (Per-Seat Booking)</option>
+                        <option>13-Seater AC Force Urbania (Private Group)</option>
+                        <option>17-Seater AC Force Urbania (Private Group)</option>
                       </select>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div>
-                        <label className="block text-xs font-semibold text-slate-600 mb-1">Itinerary Plan</label>
+                        <label className="block text-xs font-semibold text-slate-600 mb-1">Tour Package</label>
                         <select
                           value={formData.duration}
                           onChange={(e) => setFormData({ ...formData, duration: e.target.value })}
                           className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                         >
-                          <option>2 Days / 1 Night (Standard)</option>
-                          <option>3 Days / 2 Nights (Senior Pace)</option>
-                          <option>1 Day Express Group Batch</option>
+                          <option>2 Days / 1 Night Package</option>
                         </select>
                       </div>
                       <div>
@@ -524,10 +513,10 @@ function AshtavinayakYatraFromPunePage() {
               </div>
               <div className="bg-white/5 border border-white/10 rounded-2xl p-5">
                 <Car className="w-6 h-6 text-emerald-400 mb-2.5" />
-                <div className="text-xs uppercase tracking-wider text-slate-400 font-semibold">Best Travel Mode</div>
-                <div className="text-2xl font-extrabold mt-1">Private AC Car / Urbania</div>
+                <div className="text-xs uppercase tracking-wider text-slate-400 font-semibold">Dedicated Tour Vehicle</div>
+                <div className="text-2xl font-extrabold mt-1">AC Force Urbania</div>
                 <p className="text-xs text-slate-300 mt-1">
-                  Package from ₹11,500 (Cab) or ₹3,111/person (Group Seat).
+                  13/17-seater luxury pushback recliners for our 2D / 1N yatra.
                 </p>
               </div>
             </div>
@@ -703,7 +692,7 @@ function AshtavinayakYatraFromPunePage() {
                 <li className="flex gap-3">
                   <CheckCircle2 className="w-4 h-4 text-brand-green-dark shrink-0 mt-0.5" />
                   <span>
-                    <strong>05:30 AM – Pune Doorstep Pickup:</strong> AC car / Force Urbania arrives at your residence in Hadapsar, Kothrud, Viman Nagar, Wakad, or Swargate.
+                    <strong>05:30 AM – Pune Doorstep Pickup:</strong> Luxury AC Force Urbania arrives at your pickup point in Hadapsar, Kothrud, Viman Nagar, Wakad, or Swargate.
                   </span>
                 </li>
                 <li className="flex gap-3">
@@ -778,13 +767,13 @@ function AshtavinayakYatraFromPunePage() {
 
           <div className="mt-6 p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
             <span className="text-slate-700">
-              <strong>Need a 3-Day Relaxed Schedule</strong> for elderly parents, or a <strong>1-Day Group Bus Departure (₹3,111/seat)</strong>?
+              Want to explore our full step-by-step Ashtavinayak route guide and temple darshan rules?
             </span>
             <Link
               to="/blog/ashtavinayak-darshan-from-pune"
               className="font-bold text-brand-blue-deep hover:text-brand-green-dark flex items-center gap-1 shrink-0"
             >
-              Compare 2-Day vs 3-Day Itineraries <ArrowRight className="w-4 h-4" />
+              Read Complete Ashtavinayak Guide <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </section>
@@ -793,13 +782,13 @@ function AshtavinayakYatraFromPunePage() {
         <section id="package-facilities" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
           <div className="text-center max-w-3xl mx-auto mb-8">
             <span className="text-xs font-bold uppercase tracking-wider text-brand-green-dark bg-brand-green/10 px-3 py-1 rounded-full">
-              5. Transparent Car &amp; Urbania Fares
+              5. Force Urbania 2D / 1N Package
             </span>
             <h2 className="text-2xl md:text-3xl font-extrabold text-brand-blue-deep mt-3">
-              Ashtavinayak Tour Package Cost &amp; Included Facilities
+              2 Days / 1 Night Force Urbania Package &amp; Facilities
             </h2>
             <p className="mt-2 text-slate-600 text-sm md:text-base">
-              All-inclusive car and Force Urbania charter rates covering fuel, tolls, parking, and driver allowances—zero hidden extras.
+              Available strictly in Luxury AC Force Urbania for our 2 Days / 1 Night circuit covering fuel, FASTag tolls, parking, and driver allowances.
             </p>
           </div>
 
@@ -809,10 +798,10 @@ function AshtavinayakYatraFromPunePage() {
               <table className="w-full text-left border-collapse text-xs sm:text-sm">
                 <thead className="bg-brand-blue-deep text-white">
                   <tr>
-                    <th className="p-4 font-bold">Vehicle Option</th>
+                    <th className="p-4 font-bold">Force Urbania Option</th>
                     <th className="p-4 font-bold">Capacity</th>
-                    <th className="p-4 font-bold">2-Day Package</th>
-                    <th className="p-4 font-bold">3-Day Package</th>
+                    <th className="p-4 font-bold">Duration</th>
+                    <th className="p-4 font-bold">2D / 1N Package Rate</th>
                     <th className="p-4 font-bold">Recommended For</th>
                   </tr>
                 </thead>
@@ -821,8 +810,8 @@ function AshtavinayakYatraFromPunePage() {
                     <tr key={idx} className="hover:bg-slate-50">
                       <td className="p-4 font-bold text-slate-900">{pkg.vehicle}</td>
                       <td className="p-4 text-slate-700">{pkg.capacity}</td>
-                      <td className="p-4 font-extrabold text-brand-green-dark">{pkg.twoDayRate}</td>
-                      <td className="p-4 font-bold text-slate-800">{pkg.threeDayRate}</td>
+                      <td className="p-4 font-semibold text-slate-800">{pkg.duration}</td>
+                      <td className="p-4 font-extrabold text-brand-green-dark">{pkg.rate}</td>
                       <td className="p-4 text-slate-600">{pkg.bestFor}</td>
                     </tr>
                   ))}
@@ -934,7 +923,7 @@ function AshtavinayakYatraFromPunePage() {
               Book Your Ashtavinayak Yatra from Pune Today
             </h2>
             <p className="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base mb-7 leading-relaxed">
-              Reserve an AC Sedan, SUV, Innova Crysta, or Luxury Force Urbania directly with Shailraj Travels (Gopal Patti, Manjri Budruk, Hadapsar, Pune). Instant transparent quotes on WhatsApp.
+              Reserve your 2 Days / 1 Night Luxury AC Force Urbania tour directly with Shailraj Travels (Gopal Patti, Manjri Budruk, Hadapsar, Pune). Instant transparent quotes on WhatsApp.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a
@@ -954,10 +943,10 @@ function AshtavinayakYatraFromPunePage() {
                 Call +91 97644 13556
               </a>
               <Link
-                to="/tours/pune-to-ashtavinayak-darshan"
+                to="/tours"
                 className="inline-flex items-center gap-2 px-6 py-4 rounded-xl font-bold border border-white/30 text-white hover:bg-white/10 transition-colors"
               >
-                Group Tour Dates (₹3,111) <ArrowRight className="w-4 h-4" />
+                View All Tour Packages <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
