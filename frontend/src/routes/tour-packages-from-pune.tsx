@@ -17,7 +17,6 @@ import {
   Calendar,
   CheckCircle2,
   ArrowRight,
-  Sparkles,
   Car,
   Compass,
   BookOpen,
@@ -200,7 +199,7 @@ function TourPackagesFromPunePage() {
       <SchemaMarkup schema={faqSchema} />
       <SchemaMarkup schema={breadcrumbSchema} />
 
-      <main className="flex-1 pt-24 pb-20">
+      <main className="flex-1 pt-28 sm:pt-32 lg:pt-36 pb-20">
         {/* Breadcrumb Navigation */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-xs md:text-sm text-slate-500 flex items-center gap-2">
           <Link to="/" className="hover:text-brand-green-dark transition-colors">Home</Link>
@@ -209,47 +208,44 @@ function TourPackagesFromPunePage() {
         </div>
 
         {/* Hero Banner */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-10">
-          <div className="bg-gradient-to-br from-brand-mist via-white to-brand-mist/50 rounded-3xl p-8 md:p-12 border border-brand-green/20 shadow-sm relative overflow-hidden">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 text-brand-green-dark border border-brand-green/20 mb-4 text-xs md:text-sm font-bold">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Doorstep Pickup Across Pune & PCMC • All-Inclusive Pricing</span>
-            </div>
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-10">
+          <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-green-dark mb-3">
+            Doorstep Pickup Across Pune &amp; PCMC • All-Inclusive Pricing
+          </p>
 
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-blue-deep leading-tight">
-              Tour Packages from Pune — <span className="text-brand-green-dark">Shailraj Travels</span>
-            </h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-blue-deep leading-tight">
+            Tour Packages from Pune — <span className="text-brand-green-dark">Shailraj Travels</span>
+          </h1>
 
-            <p className="mt-4 text-base md:text-lg text-slate-700 max-w-3xl leading-relaxed">
-              Explore our complete directory of handcrafted tour packages departing from Pune. From revered spiritual yatras and Jyotirlinga circuits to relaxing family vacations, every package includes luxury AC transport, verified hotels, and experienced guidance.
+          <p className="mt-4 text-base md:text-lg text-slate-700 max-w-3xl leading-relaxed">
+            Explore our complete directory of handcrafted tour packages departing from Pune. From revered spiritual yatras and Jyotirlinga circuits to relaxing family vacations, every package includes luxury AC transport, verified hotels, and experienced guidance.
+          </p>
+
+          {/* Direct Crawlable AEO Answer Block */}
+          <div className="mt-6 pt-5 border-t border-slate-200 max-w-3xl">
+            <h2 className="text-sm font-bold uppercase tracking-wider text-brand-blue-deep mb-2 flex items-center gap-2">
+              <ShieldCheck className="w-4 h-4 text-brand-green-dark" />
+              What Tour Packages are Available from Pune?
+            </h2>
+            <p className="text-sm md:text-base text-slate-700 leading-relaxed">
+              <strong>Shailraj Travels</strong> operates popular tour packages from Pune including the 3-Day Pune to Ujjain Mahakal &amp; Omkareshwar Tour, 2 to 3-Day Complete Ashtavinayak Yatra, 5 Jyotirlinga of Maharashtra Circuit, Char Dham Himalayan Yatra, and Tirupati Balaji VIP Darshan. All packages are available in group departures or private family charters in AC Force Urbania and Innova Crysta.
             </p>
+          </div>
 
-            {/* Direct Crawlable AEO Answer Card */}
-            <div className="mt-6 p-5 rounded-2xl bg-white border border-brand-green/30 shadow-md">
-              <h2 className="text-sm font-bold uppercase tracking-wider text-brand-blue-deep mb-2 flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-brand-green-dark" />
-                What Tour Packages are Available from Pune?
-              </h2>
-              <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                <strong>Shailraj Travels</strong> operates popular tour packages from Pune including the 3-Day Pune to Ujjain Mahakal & Omkareshwar Tour, 2 to 3-Day Complete Ashtavinayak Yatra, 5 Jyotirlinga of Maharashtra Circuit, Char Dham Himalayan Yatra, and Tirupati Balaji VIP Darshan. All packages are available in group departures or private family charters in AC Force Urbania and Innova Crysta.
-              </p>
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <a
-                href="tel:+919764413556"
-                className="btn-cta inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white shadow-lg shadow-brand-blue/20"
-              >
-                <Phone className="w-4 h-4" />
-                Call for Package Availability (+91 97644 13556)
-              </a>
-              <Link
-                to="/pilgrimage-guides"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold bg-white text-brand-blue-deep border border-slate-300 hover:bg-slate-50 transition-colors"
-              >
-                Read Route & Travel Guides <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <a
+              href="tel:+919764413556"
+              className="btn-cta inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white shadow-lg shadow-brand-blue/20"
+            >
+              <Phone className="w-4 h-4" />
+              Call for Package Availability (+91 97644 13556)
+            </a>
+            <Link
+              to="/pilgrimage-guides"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold bg-white text-brand-blue-deep border border-slate-300 hover:bg-slate-50 transition-colors"
+            >
+              Read Route &amp; Travel Guides <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </section>
 
