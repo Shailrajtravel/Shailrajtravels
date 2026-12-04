@@ -116,6 +116,7 @@ export function buildEnhancedSitemap() {
     { url: '/tour-operator-in-pune', priority: '0.95', changefreq: 'weekly' },
     { url: '/tour-packages-from-pune', priority: '0.95', changefreq: 'weekly' },
     { url: '/pilgrimage-tours-from-pune', priority: '0.95', changefreq: 'weekly' },
+    { url: '/ashtavinayak-yatra-from-pune', priority: '0.95', changefreq: 'weekly' },
     { url: '/family-tours-from-pune', priority: '0.85', changefreq: 'weekly' },
     { url: '/group-tours-from-pune', priority: '0.85', changefreq: 'weekly' },
     { url: '/maharashtra-tour-packages', priority: '0.90', changefreq: 'weekly' },

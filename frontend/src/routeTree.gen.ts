@@ -37,6 +37,7 @@ import { Route as FamilyToursFromPuneRouteImport } from './routes/family-tours-f
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CancellationPolicyRouteImport } from './routes/cancellation-policy'
 import { Route as AuthorsRouteImport } from './routes/authors'
+import { Route as AshtavinayakYatraFromPuneRouteImport } from './routes/ashtavinayak-yatra-from-pune'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AboutShailrajTravelsRouteImport } from './routes/about-shailraj-travels'
 import { Route as AboutRouteImport } from './routes/about'
@@ -198,6 +199,12 @@ const AuthorsRoute = AuthorsRouteImport.update({
   path: '/authors',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AshtavinayakYatraFromPuneRoute =
+  AshtavinayakYatraFromPuneRouteImport.update({
+    id: '/ashtavinayak-yatra-from-pune',
+    path: '/ashtavinayak-yatra-from-pune',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AdminRoute = AdminRouteImport.update({
   id: '/admin',
   path: '/admin',
@@ -300,6 +307,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/about-shailraj-travels': typeof AboutShailrajTravelsRoute
   '/admin': typeof AdminRoute
+  '/ashtavinayak-yatra-from-pune': typeof AshtavinayakYatraFromPuneRoute
   '/authors': typeof AuthorsRoute
   '/cancellation-policy': typeof CancellationPolicyRoute
   '/contact': typeof ContactRoute
@@ -349,6 +357,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/about-shailraj-travels': typeof AboutShailrajTravelsRoute
   '/admin': typeof AdminRoute
+  '/ashtavinayak-yatra-from-pune': typeof AshtavinayakYatraFromPuneRoute
   '/authors': typeof AuthorsRoute
   '/cancellation-policy': typeof CancellationPolicyRoute
   '/contact': typeof ContactRoute
@@ -399,6 +408,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/about-shailraj-travels': typeof AboutShailrajTravelsRoute
   '/admin': typeof AdminRoute
+  '/ashtavinayak-yatra-from-pune': typeof AshtavinayakYatraFromPuneRoute
   '/authors': typeof AuthorsRoute
   '/cancellation-policy': typeof CancellationPolicyRoute
   '/contact': typeof ContactRoute
@@ -450,6 +460,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/about-shailraj-travels'
     | '/admin'
+    | '/ashtavinayak-yatra-from-pune'
     | '/authors'
     | '/cancellation-policy'
     | '/contact'
@@ -499,6 +510,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/about-shailraj-travels'
     | '/admin'
+    | '/ashtavinayak-yatra-from-pune'
     | '/authors'
     | '/cancellation-policy'
     | '/contact'
@@ -548,6 +560,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/about-shailraj-travels'
     | '/admin'
+    | '/ashtavinayak-yatra-from-pune'
     | '/authors'
     | '/cancellation-policy'
     | '/contact'
@@ -598,6 +611,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   AboutShailrajTravelsRoute: typeof AboutShailrajTravelsRoute
   AdminRoute: typeof AdminRoute
+  AshtavinayakYatraFromPuneRoute: typeof AshtavinayakYatraFromPuneRoute
   AuthorsRoute: typeof AuthorsRoute
   CancellationPolicyRoute: typeof CancellationPolicyRoute
   ContactRoute: typeof ContactRoute
@@ -841,6 +855,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthorsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ashtavinayak-yatra-from-pune': {
+      id: '/ashtavinayak-yatra-from-pune'
+      path: '/ashtavinayak-yatra-from-pune'
+      fullPath: '/ashtavinayak-yatra-from-pune'
+      preLoaderRoute: typeof AshtavinayakYatraFromPuneRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/admin': {
       id: '/admin'
       path: '/admin'
@@ -982,6 +1003,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   AboutShailrajTravelsRoute: AboutShailrajTravelsRoute,
   AdminRoute: AdminRoute,
+  AshtavinayakYatraFromPuneRoute: AshtavinayakYatraFromPuneRoute,
   AuthorsRoute: AuthorsRoute,
   CancellationPolicyRoute: CancellationPolicyRoute,
   ContactRoute: ContactRoute,
