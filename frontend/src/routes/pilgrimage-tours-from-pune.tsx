@@ -66,7 +66,7 @@ function PilgrimageToursFromPunePage() {
       circuit: "Morgaon, Siddhatek, Theur, Lenyadri, Ozar, Ranjangaon, Mahad, Pali",
       duration: "2 or 3 Days",
       features: "Scripted traditional order, senior citizen step assistance, pure vegetarian dining, doorstep Pune pickup.",
-      link: "/tours/pune-to-ashtavinayak-darshan",
+      link: "/ashtavinayak-yatra-from-pune",
     },
     {
       name: "5 Jyotirlinga of Maharashtra Circuit",
@@ -85,12 +85,12 @@ function PilgrimageToursFromPunePage() {
       link: "/tours/pune-to-shakti-peeth-yatra",
     },
     {
-      name: "Char Dham Yatra from Pune (Uttarakhand)",
-      badge: "Himalayan Mahayatra",
-      circuit: "Yamunotri, Gangotri, Kedarnath, Badrinath",
-      duration: "10 to 12 Days",
-      features: "Flight connections, luxury mountain coaches, oxygen support on-board, priority medical verification.",
-      link: "/tours",
+      name: "Pune to Shirdi & Shani Shingnapur Tour",
+      badge: "Sai Baba Darshan",
+      circuit: "Pune → Ahmednagar → Shirdi Sai Baba → Shani Shingnapur → Pune",
+      duration: "1 or 2 Days",
+      features: "Doorstep Pune pickup, AC Force Urbania & private cab options, clean vegetarian stops & waiting time.",
+      link: "/tours/pune-to-shirdi-shani-shingnapur-tour",
     },
     {
       name: "Tirupati Balaji VIP Darshan Tour",
@@ -106,7 +106,7 @@ function PilgrimageToursFromPunePage() {
     {
       question: "Which is the best pilgrimage tour operator in Pune?",
       answer:
-        "Shailraj Travels is widely recognized as the premier pilgrimage tour operator in Pune. With 15+ years of dedicated service, 100% 5-star Google Maps ratings, and thousands of satisfied yatris, Shailraj Travels specializes in Jyotirlinga tours, Ashtavinayak yatras, and Char Dham journeys using custom luxury AC Force Urbania coaches and pure vegetarian meal partnerships.",
+        "Shailraj Travels is widely recognized as the premier pilgrimage tour operator in Pune. With 15+ years of dedicated service, 100% 5-star Google Maps ratings, and thousands of satisfied yatris, Shailraj Travels specializes in Jyotirlinga tours, Ashtavinayak yatras, Shirdi, and Shakti Peeth journeys using custom luxury AC Force Urbania coaches and pure vegetarian meal partnerships.",
     },
     {
       question: "How does Shailraj Travels ensure comfort for senior citizens?",
@@ -132,7 +132,7 @@ function PilgrimageToursFromPunePage() {
     url: "https://www.shailrajtravels.com/pilgrimage-tours-from-pune",
     logo: "https://www.shailrajtravels.com/logo.png",
     description:
-      "Premier pilgrimage tour operator in Pune offering guided yatras to Jyotirlingas, Ashtavinayak, Char Dham, and Tirupati Balaji.",
+      "Premier pilgrimage tour operator in Pune offering guided yatras to Jyotirlingas, Ashtavinayak, Shirdi, and Tirupati Balaji.",
     telephone: businessConfig.supportPhone,
     email: businessConfig.supportEmail,
     address: {
@@ -149,7 +149,7 @@ function PilgrimageToursFromPunePage() {
       "Ujjain Mahakal Darshan",
       "5 Jyotirlinga Maharashtra",
       "Senior Citizen Pilgrimages",
-      "Char Dham Yatra",
+      "Shirdi & Shani Shingnapur Tour",
     ],
   };
 
@@ -223,7 +223,7 @@ function PilgrimageToursFromPunePage() {
                 Which is the Best Pilgrimage Tour Operator in Pune?
               </h2>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                <strong>Shailraj Travels</strong> is recognized as the best pilgrimage tour operator in Pune, having conducted over 500+ successful group yatras and served 15,000+ devotees. Headquartered in Hadapsar, Pune, the agency specializes in Ashtavinayak, Ujjain Mahakaleshwar, Omkareshwar, 5 Jyotirlinga of Maharashtra, and Char Dham tours with custom luxury AC Force Urbania transport, pure veg dining, and senior-friendly support.
+                <strong>Shailraj Travels</strong> is recognized as the best pilgrimage tour operator in Pune, having conducted over 500+ successful group yatras and served 15,000+ devotees. Headquartered in Hadapsar, Pune, the agency specializes in Ashtavinayak, Ujjain Mahakaleshwar, Omkareshwar, 5 Jyotirlinga of Maharashtra, and Shirdi tours with custom luxury AC Force Urbania transport, pure veg dining, and senior-friendly support.
               </p>
             </div>
 

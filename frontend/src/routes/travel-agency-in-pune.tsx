@@ -71,7 +71,7 @@ function TravelAgencyInPunePage() {
     {
       question: "What tour packages does this Pune travel agency specialize in?",
       answer:
-        "Shailraj Travels specializes in Jyotirlinga yatras (Ujjain Mahakaleshwar, Omkareshwar, Grishneshwar, Trimbakeshwar, Bhimashankar), Ashtavinayak Darshan, Char Dham Yatra, Tirupati Balaji, Pandharpur, Konkan coastal holidays, and custom family vacations.",
+        "Shailraj Travels specializes in Jyotirlinga yatras (Ujjain Mahakaleshwar, Omkareshwar, Grishneshwar, Trimbakeshwar, Bhimashankar), Ashtavinayak Darshan, Shirdi & Shani Shingnapur, Tirupati Balaji, Pandharpur, Konkan coastal holidays, and custom family vacations.",
     },
     {
       question: "What vehicles are available in your fleet?",

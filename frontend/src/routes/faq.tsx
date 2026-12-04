@@ -12,7 +12,7 @@ export const Route = createFileRoute("/faq")({
   },
   head: () => ({
     meta: generateSEO({
-      title: "Pilgrimage FAQs | Char Dham, Ashtavinayak, Jyotirlinga Questions",
+      title: "Pilgrimage FAQs | Ujjain, Ashtavinayak, Jyotirlinga Questions",
       description:
         "Frequently asked questions about our pilgrimage tours. Learn about booking, cancellation, physical fitness, and what to pack.",
       canonicalUrl: "https://www.shailrajtravels.com/faq",

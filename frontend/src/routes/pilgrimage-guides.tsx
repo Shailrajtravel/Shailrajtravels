@@ -34,7 +34,7 @@ export const Route = createFileRoute("/pilgrimage-guides")({
     meta: generateSEO({
       title: "Shailraj Travels Knowledge Hub | Pilgrimage Guides & Route Maps",
       description:
-        "Comprehensive pilgrimage guides, temple darshan advice, route itineraries, and travel planning from Pune. Covering Ujjain, Ashtavinayak, Jyotirlingas, and Char Dham.",
+        "Comprehensive pilgrimage guides, temple darshan advice, route itineraries, and travel planning from Pune. Covering Ujjain, Ashtavinayak, Jyotirlingas, and Shirdi.",
       canonicalUrl: "https://www.shailrajtravels.com/pilgrimage-guides",
     }),
     links: [{ rel: "canonical", href: "https://www.shailrajtravels.com/pilgrimage-guides" }],

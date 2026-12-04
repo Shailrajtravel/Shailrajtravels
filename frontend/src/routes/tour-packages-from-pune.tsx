@@ -73,11 +73,11 @@ function TourPackagesFromPunePage() {
     {
       title: "Complete Ashtavinayak Yatra from Pune",
       duration: "2 or 3 Days",
-      price: "Custom & Group Rates",
+      price: "From ₹11,500 (Cab)",
       circuit: "Morgaon → Siddhatek → Theur → Lenyadri → Ozar → Ranjangaon → Mahad → Pali",
-      vehicle: "AC Force Urbania / Luxury Coach",
+      vehicle: "AC Force Urbania / Innova Crysta / Dzire",
       highlights: ["Scripted Traditional Route Order", "Senior-friendly Halts", "Verified Dining", "Guide Assistance"],
-      link: "/tours/ashtavinayak-yatra",
+      link: "/ashtavinayak-yatra-from-pune",
     },
     {
       title: "5 Jyotirlinga of Maharashtra Circuit",
@@ -98,13 +98,13 @@ function TourPackagesFromPunePage() {
       link: "/tours/pune-to-shakti-peeth-yatra",
     },
     {
-      title: "Char Dham Yatra from Pune (Himalayan Pilgrimage)",
-      duration: "10 to 12 Days",
-      price: "All-Inclusive Flight + Coach",
-      circuit: "Yamunotri → Gangotri → Kedarnath → Badrinath",
-      vehicle: "Flight to Delhi/Dehradun + Luxury Hill Coach",
-      highlights: ["Priority Medical Screening", "Helicopter / Pony Booking", "Oxygen Cylinders on Board", "Verified Stays"],
-      link: "/pilgrimage-tours-from-pune",
+      title: "Pune to Shirdi & Shani Shingnapur Tour",
+      duration: "1 or 2 Days",
+      price: "From ₹4,800",
+      circuit: "Pune → Ahmednagar → Shirdi Sai Baba → Shani Shingnapur → Pune",
+      vehicle: "AC Force Urbania / Private AC Cab",
+      highlights: ["Doorstep Pune Pickup & Drop", "Fuel, Tolls & Driver Included", "Free Waiting for Darshan", "Pure Veg Halts"],
+      link: "/tours/pune-to-shirdi-shani-shingnapur-tour",
     },
     {
       title: "Tirupati Balaji VIP Darshan Tour from Pune",
@@ -147,7 +147,7 @@ function TourPackagesFromPunePage() {
     url: "https://www.shailrajtravels.com/tour-packages-from-pune",
     logo: "https://www.shailrajtravels.com/logo.png",
     description:
-      "Curated tour packages departing from Pune including Ujjain Mahakal, Ashtavinayak, 5 Jyotirlinga Maharashtra, Char Dham, and Tirupati Balaji.",
+      "Curated tour packages departing from Pune including Ujjain Mahakal, Ashtavinayak, 5 Jyotirlinga Maharashtra, Shirdi, and Tirupati Balaji.",
     telephone: businessConfig.supportPhone,
     email: businessConfig.supportEmail,
     address: {
@@ -228,7 +228,7 @@ function TourPackagesFromPunePage() {
               What Tour Packages are Available from Pune?
             </h2>
             <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-              <strong>Shailraj Travels</strong> operates popular tour packages from Pune including the 3-Day Pune to Ujjain Mahakal &amp; Omkareshwar Tour, 2 to 3-Day Complete Ashtavinayak Yatra, 5 Jyotirlinga of Maharashtra Circuit, Char Dham Himalayan Yatra, and Tirupati Balaji VIP Darshan. All packages are available in group departures or private family charters in AC Force Urbania and Innova Crysta.
+              <strong>Shailraj Travels</strong> operates popular tour packages from Pune including the 3-Day Pune to Ujjain Mahakal &amp; Omkareshwar Tour, 2 to 3-Day Complete Ashtavinayak Yatra, 5 Jyotirlinga of Maharashtra Circuit, Shirdi &amp; Shani Shingnapur Tour, and Tirupati Balaji VIP Darshan. All packages are available in group departures or private family charters in AC Force Urbania and Innova Crysta.
             </p>
           </div>
 

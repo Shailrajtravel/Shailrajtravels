@@ -46,7 +46,7 @@ function AboutEntityPage() {
     url: "https://www.shailrajtravels.com",
     logo: "https://www.shailrajtravels.com/logo.png",
     description:
-      "Specialized pilgrimage tour operator in Maharashtra focusing on Ashtavinayak, Jyotirlinga, Char Dham, and Tirupati tours.",
+      "Specialized pilgrimage tour operator in Maharashtra focusing on Ashtavinayak, Jyotirlinga, Shirdi, and Tirupati tours.",
     foundingDate: "2021",
     founder: {
       "@type": "Person",
@@ -130,7 +130,7 @@ function AboutEntityPage() {
               Founded in {businessConfig.establishedYear} by {businessConfig.founderName} and Co-Founder {businessConfig.coFounderName}, Shailraj
               Travels began with a simple vision: to make sacred Hindu pilgrimages accessible,
               comfortable, and deeply spiritual for every family. We recognized that organizing
-              tours like the Ashtavinayak Yatra or Char Dham requires meticulous logistical planning
+              tours like the Ashtavinayak Yatra or Jyotirlinga circuits requires meticulous logistical planning
               and deep cultural understanding. Over the last{" "}
               {new Date().getFullYear() - businessConfig.establishedYear} years, we have grown from
               a small local operator in Pune to one of Maharashtra's most trusted pilgrimage travel
@@ -165,14 +165,10 @@ function AboutEntityPage() {
                 all 8 Ganesha temples.
               </li>
               <li>
-                <strong>Jyotirlinga Darshan:</strong> Seamless pan-India Shiva temple circuits.
+                <strong>Jyotirlinga Darshan:</strong> Seamless Maharashtra and MP Shiva temple circuits.
               </li>
               <li>
-                <strong>Char Dham Yatra:</strong> Safe, high-altitude Himalayan logistics including
-                helicopter bookings.
-              </li>
-              <li>
-                <strong>Shirdi & Tirupati Balaji:</strong> Hassle-free VIP darshan access.
+                <strong>Shirdi & Tirupati Balaji:</strong> Hassle-free darshan access and doorstep Pune pickup.
               </li>
             </ul>
           </section>
