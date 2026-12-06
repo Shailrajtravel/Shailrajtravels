@@ -25,6 +25,12 @@
 /blog/tag/$tagSlug /blog 301
 /blog/tag/%24tagSlug /blog 301
 /blog/tag/ac-force-urbania. /blog/tag/ac-force-urbania 301
+/blog/category/$categorySlug /blog 301
+/blog/category/%24categorySlug /blog 301
+/blog/$slug /blog 301
+/blog/%24slug /blog 301
+/blog/author/mayur-pati /blog/author/mayur-patil 301
+/author/mayur-pati /blog/author/mayur-patil 301
 /author/shailesh-raj /blog/author/mayur-patil 301
 /blog/author/shailesh-raj /blog/author/mayur-patil 301
 /author/priya-deshmukh /blog/author/shaila-mayur-patil 301

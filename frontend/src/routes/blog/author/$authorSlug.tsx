@@ -10,13 +10,20 @@ import { Calendar, ChevronRight, User } from 'lucide-react';
 
 export const Route = createFileRoute("/blog/author/$authorSlug")({
   loader: ({ params }) => {
-    if (!params.authorSlug || params.authorSlug === '$authorSlug' || params.authorSlug === 'undefined') {
+    const cleanSlug = (params.authorSlug || '').trim().toLowerCase();
+    if (!cleanSlug || cleanSlug === '$authorslug' || cleanSlug === 'undefined') {
       throw redirect({ to: '/authors', statusCode: 301 });
     }
-    const author = blogAuthors[params.authorSlug];
+    if (cleanSlug === 'mayur-pati' || cleanSlug === 'shailesh-raj') {
+      throw redirect({ to: '/blog/author/mayur-patil', statusCode: 301 });
+    }
+    if (cleanSlug === 'priya-deshmukh') {
+      throw redirect({ to: '/blog/author/shaila-mayur-patil', statusCode: 301 });
+    }
+    const author = blogAuthors[cleanSlug] || blogAuthors[params.authorSlug];
     if (!author) throw redirect({ to: "/authors", statusCode: 301 });
 
-    const posts = blogPosts.filter((p) => p.authorId === params.authorSlug);
+    const posts = blogPosts.filter((p) => p.authorId === author.id);
 
     return { author, posts };
   },

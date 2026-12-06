@@ -767,7 +767,23 @@ function AshtavinayakYatraFromPunePage() {
 
           <div className="mt-6 p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
             <span className="text-slate-700">
-              Want to explore our full step-by-step Ashtavinayak route guide and temple darshan rules?
+              Explore our step-by-step{" "}
+              <Link to="/facts/ashtavinayak-yatra-facts" className="font-semibold text-brand-blue-deep hover:underline">
+                Ashtavinayak Yatra Facts
+              </Link>
+              ,{" "}
+              <Link to="/resources/ashtavinayak-yatra-packing-list" className="font-semibold text-brand-blue-deep hover:underline">
+                Packing List
+              </Link>
+              ,{" "}
+              <Link to="/compare/ashtavinayak-vs-saptashrungi" className="font-semibold text-brand-blue-deep hover:underline">
+                Ashtavinayak vs Saptashrungi Comparison
+              </Link>
+              , and{" "}
+              <Link to="/pilgrimage-tours-from-pune" className="font-semibold text-brand-blue-deep hover:underline">
+                Pilgrimage Tours from Pune
+              </Link>
+              .
             </span>
             <Link
               to="/blog/ashtavinayak-darshan-from-pune"

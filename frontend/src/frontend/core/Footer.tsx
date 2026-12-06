@@ -360,10 +360,10 @@ export function FooterSection({ t: propT, lang = "en" }: { t?: typeof translatio
               About Shailraj Travels
             </Link>
             <Link to="/faq" className="text-slate-400 hover:text-white transition-colors py-0.5">
-              FAQs & Help
+              FAQs &amp; Help
             </Link>
-            <Link to={"/offers/pune-to-lalbag-raja-darshan" as any} className="text-slate-400 hover:text-white transition-colors py-0.5">
-              Lalbaug Raja Darshan Offer
+            <Link to="/ashtavinayak-yatra-from-pune" className="text-slate-400 hover:text-white transition-colors py-0.5">
+              Ashtavinayak Yatra Package
             </Link>
             <Link to={"/blog/pune-to-ujjain-tour-guide-mahakal-darshan-itinerary" as any} className="text-slate-400 hover:text-white transition-colors py-0.5">
               Pune to Ujjain Guide

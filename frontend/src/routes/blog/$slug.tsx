@@ -31,7 +31,7 @@ import { LazyImage } from '@/frontend/shared/ui/lazy-image';
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: async ({ params }) => {
-    if (!params.slug || params.slug === 'undefined' || params.slug === 'null') {
+    if (!params.slug || params.slug === '$slug' || params.slug === 'undefined' || params.slug === 'null') {
       throw redirect({ to: '/blog', statusCode: 301 });
     }
     if (params.slug === 'pune-to-ashtavinayak-tour-guide-route-map-itinerary') {

@@ -286,14 +286,6 @@ export function buildEnhancedSitemap() {
     xml += `  </url>\n\n`;
   }
 
-  // Offers
-  xml += `  <url>\n`;
-  xml += `    <loc>${BASE_URL}/offers/pune-to-lalbag-raja-darshan</loc>\n`;
-  xml += `    <lastmod>${today}</lastmod>\n`;
-  xml += `    <changefreq>weekly</changefreq>\n`;
-  xml += `    <priority>0.80</priority>\n`;
-  xml += `  </url>\n\n`;
-
   xml += `</urlset>\n`;
 
   const targetPath = path.join(publicDir, 'sitemap.xml');
@@ -306,7 +298,7 @@ export function buildEnhancedSitemap() {
   - Comparisons: ${comparisonSlugs.length}
   - Facts: ${factSlugs.length}
   - Resources: ${resourceSlugs.length}
-  - Total URLs: ${coreRoutes.length + 1 + tourSlugs.length + blogSlugs.length + comparisonSlugs.length + factSlugs.length + resourceSlugs.length + 1}
+  - Total URLs: ${coreRoutes.length + 1 + tourSlugs.length + blogSlugs.length + comparisonSlugs.length + factSlugs.length + resourceSlugs.length}
   `);
 }
 

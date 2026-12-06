@@ -93,6 +93,22 @@ function PilgrimageToursFromPunePage() {
       link: "/tours/pune-to-shirdi-shani-shingnapur-tour",
     },
     {
+      name: "Pune to Girnar & Dwarka Somnath Yatra",
+      badge: "Gujarat Spiritual Circuit",
+      circuit: "Pune → Dwarka → Nageshwar Jyotirlinga → Somnath → Girnar",
+      duration: "5 Days / 4 Nights",
+      features: "Covers Dwarkadhish, Nageshwar, Somnath Jyotirlinga & Girnar in luxury AC Force Urbania.",
+      link: "/tours/pune-to-girnar-spiritual-tour",
+    },
+    {
+      name: "Mumbai to Girnar & Somnath Spiritual Tour",
+      badge: "Mumbai Departure",
+      circuit: "Mumbai → Dwarka → Bet Dwarka → Somnath → Girnar",
+      duration: "5 Days / 4 Nights",
+      features: "Comfortable overnight transit, Nageshwar & Somnath darshan, pure veg meals & AC stays.",
+      link: "/tours/mumbai-to-girnar-spiritual-tour",
+    },
+    {
       name: "Tirupati Balaji VIP Darshan Tour",
       badge: "Confirmed Sheegra Darshan",
       circuit: "Tirumala Balaji, Padmavathi Ammavari Temple",
@@ -311,6 +327,20 @@ function PilgrimageToursFromPunePage() {
               <p className="text-sm md:text-base text-slate-600 leading-relaxed max-w-3xl">
                 We understand that elderly parents deserve gentle travel. Our pilgrimage circuits feature low-entry steps, recliner seating, priority ground-floor rooms, clean Western restroom stops, and compassionate tour staff to assist throughout darshan queues.
               </p>
+              <div className="mt-4 flex flex-wrap gap-3 text-xs sm:text-sm font-semibold">
+                <Link to="/facts/shirdi-facts" className="text-brand-blue-deep hover:text-brand-green-dark underline">
+                  Shirdi Temple Facts
+                </Link>
+                <Link to="/facts/jyotirlinga-facts" className="text-brand-blue-deep hover:text-brand-green-dark underline">
+                  12 Jyotirlinga Statistics
+                </Link>
+                <Link to="/resources/saptashrungi-vani-ropeway-guide" className="text-brand-blue-deep hover:text-brand-green-dark underline">
+                  Saptashrungi Vani Ropeway Guide
+                </Link>
+                <Link to="/resources/dwarka-somnath-travel-checklist" className="text-brand-blue-deep hover:text-brand-green-dark underline">
+                  Dwarka &amp; Somnath Checklist
+                </Link>
+              </div>
             </div>
           </div>
         </section>

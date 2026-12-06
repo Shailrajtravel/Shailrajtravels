@@ -107,6 +107,15 @@ function TourPackagesFromPunePage() {
       link: "/tours/pune-to-shirdi-shani-shingnapur-tour",
     },
     {
+      title: "Pune to Girnar, Dwarka & Somnath Tour",
+      duration: "5 Days / 4 Nights",
+      price: "Custom & Group Rates",
+      circuit: "Pune → Dwarkadhish → Nageshwar → Somnath → Girnar → Pune",
+      vehicle: "AC Force Urbania",
+      highlights: ["Nageshwar & Somnath Jyotirlinga", "Dwarkadhish Darshan", "Girnar Sightseeing", "Pure Veg Dining"],
+      link: "/tours/pune-to-girnar-spiritual-tour",
+    },
+    {
       title: "Tirupati Balaji VIP Darshan Tour from Pune",
       duration: "3 Days / 2 Nights",
       price: "Confirmed Sheegra Darshan",
@@ -305,6 +314,26 @@ function TourPackagesFromPunePage() {
                 </div>
               </div>
             ))}
+          </div>
+
+          <div className="mt-10 p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-4 text-sm">
+            <div className="flex flex-wrap gap-4 font-semibold text-brand-blue-deep">
+              <Link to="/pilgrimage-tours-from-pune" className="hover:text-brand-green-dark underline">
+                Pilgrimage Tours from Pune
+              </Link>
+              <Link to="/maharashtra-tour-packages" className="hover:text-brand-green-dark underline">
+                Maharashtra Tour Packages
+              </Link>
+              <Link to="/travel-agency-in-pune" className="hover:text-brand-green-dark underline">
+                Travel Agency in Pune
+              </Link>
+              <Link to="/why-choose-shailraj-travels" className="hover:text-brand-green-dark underline">
+                Why Choose Shailraj Travels
+              </Link>
+              <Link to="/blog/guide-to-best-tour-packages-and-travel-agency-in-pune" className="hover:text-brand-green-dark underline">
+                2026 Pune Tour Packages &amp; Agency Guide
+              </Link>
+            </div>
           </div>
         </section>
 

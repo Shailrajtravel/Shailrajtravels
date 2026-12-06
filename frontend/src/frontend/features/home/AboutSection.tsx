@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Link } from '@tanstack/react-router';
 import { Map, Users, Star } from 'lucide-react';
 import { getPublicStatsFn } from '@/backend/shared/bookings';
 import { highlightBrandName } from '@/frontend/core/BrandHighlight';
@@ -139,6 +140,33 @@ export function AboutSection({ lang, t }: { lang: "mr" | "en"; t: any }) {
             <p>{highlightBrandName(t.heroP2)}</p>
             <p>{highlightBrandName(t.heroP3)}</p>
             <p>{highlightBrandName(t.heroP4)}</p>
+          </div>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto text-xs md:text-sm">
+            <Link to="/tour-packages-from-pune" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Tour Packages from Pune
+            </Link>
+            <Link to="/pilgrimage-tours-from-pune" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Pilgrimage Tours from Pune
+            </Link>
+            <Link to="/ashtavinayak-yatra-from-pune" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Ashtavinayak Yatra from Pune
+            </Link>
+            <Link to="/pune-to-ujjain-bus-travels" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Pune to Ujjain Bus Travels
+            </Link>
+            <Link to="/maharashtra-tour-packages" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Maharashtra Tour Packages
+            </Link>
+            <Link to="/travel-agency-in-pune" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Travel Agency in Pune
+            </Link>
+            <Link to="/why-choose-shailraj-travels" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Why Choose Shailraj Travels
+            </Link>
+            <Link to="/pilgrimage-guides" className="px-3.5 py-2 rounded-full bg-white border border-slate-200 font-semibold text-brand-blue-deep hover:border-brand-green hover:text-brand-green-dark transition-colors shadow-xs">
+              Pilgrimage Route Guides
+            </Link>
           </div>
         </div>
       </section>

@@ -13,6 +13,7 @@ export interface SEOProps {
   googleSiteVerification?: string;
   author?: string;
   publisher?: string;
+  noIndex?: boolean;
 }
 
 export function generateSEO({
@@ -28,6 +29,7 @@ export function generateSEO({
   googleSiteVerification,
   author = "Shailraj Travels",
   publisher = "Shailraj Travels",
+  noIndex = false,
 }: SEOProps): any {
   const ogImage = passedOgImage || image || "https://www.shailrajtravels.com/og-image.jpg";
   const defaultKeywords = [
@@ -78,8 +80,8 @@ export function generateSEO({
     { name: "author", content: author },
     { name: "publisher", content: publisher },
     { name: "keywords", content: (keywords && keywords.length > 0 ? keywords : defaultKeywords).join(", ") },
-    { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
-    { name: "googlebot", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
+    { name: "robots", content: noIndex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
+    { name: "googlebot", content: noIndex ? "noindex, follow" : "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
     { property: "og:site_name", content: "Shailraj Travels" },
     { property: "og:title", content: title },
     { property: "og:description", content: description },

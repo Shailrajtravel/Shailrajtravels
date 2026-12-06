@@ -249,6 +249,102 @@ function PilgrimageKnowledgeHubPage() {
               );
             })}
           </div>
+
+          {/* Comparisons, Temple Facts & Pilgrim Checklists */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6 border-t border-slate-200">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h2 className="text-lg font-bold text-brand-blue-deep mb-3 flex items-center gap-2">
+                <Compass className="w-5 h-5 text-brand-green-dark" />
+                Circuit Comparisons
+              </h2>
+              <ul className="space-y-2.5 text-sm">
+                <li>
+                  <Link to="/compare/ujjain-vs-kashi-vishwanath" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Ujjain Mahakaleshwar vs Kashi Vishwanath Tour</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/compare/ashtavinayak-vs-saptashrungi" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Ashtavinayak Yatra vs Saptashrungi Tour</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/compare/dwarka-somnath-vs-jagannath-puri" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Dwarka Somnath vs Jagannath Puri Comparison</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h2 className="text-lg font-bold text-brand-blue-deep mb-3 flex items-center gap-2">
+                <ShieldCheck className="w-5 h-5 text-brand-green-dark" />
+                Verified Temple Facts
+              </h2>
+              <ul className="space-y-2.5 text-sm">
+                <li>
+                  <Link to="/facts/ashtavinayak-yatra-facts" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Ashtavinayak Yatra Statistics &amp; Route Facts</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/facts/jyotirlinga-facts" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>12 Jyotirlinga Locations &amp; Pilgrimage Facts</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/facts/shirdi-facts" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Shirdi Sai Baba Temple Darshan Facts</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h2 className="text-lg font-bold text-brand-blue-deep mb-3 flex items-center gap-2">
+                <Calendar className="w-5 h-5 text-brand-green-dark" />
+                Packing &amp; Darshan Checklists
+              </h2>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <Link to="/resources/ujjain-mahakaleshwar-darshan-guide" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Ujjain Mahakaleshwar Darshan &amp; Bhasma Aarti Guide</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/resources/ashtavinayak-yatra-packing-list" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Ashtavinayak Yatra Packing Checklist</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/resources/saptashrungi-vani-ropeway-guide" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Saptashrungi Vani Ropeway Timings &amp; Guide</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/resources/dwarka-somnath-travel-checklist" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Dwarka &amp; Somnath Travel Checklist</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/resources/jagannath-puri-temple-rules" className="font-semibold text-slate-700 hover:text-brand-green-dark flex items-center justify-between gap-2">
+                    <span>Jagannath Puri Temple Rules &amp; Darshan Guide</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </main>
 

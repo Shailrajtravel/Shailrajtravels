@@ -1067,6 +1067,80 @@ function PuneToUjjainBusTravelsPage() {
         </div>
       </section>
 
+      {/* Regional Ujjain Departures & Related Guides */}
+      <section className="py-12 bg-slate-50 border-t border-slate-200/80">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h2 className="text-lg font-bold text-brand-blue-deep mb-2">
+                Ujjain Mahakal Departures from Other Maharashtra Cities
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 mb-4">
+                Travelers outside Pune can also join our dedicated AC Force Urbania Jyotirlinga departures:
+              </p>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <Link to="/tours/satara-to-ujjain-spiritual-tour" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Satara to Ujjain Spiritual Tour Package &rarr;
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/tours/satana-baglan-to-ujjain-spiritual-tour" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Satana (Baglan) to Ujjain Spiritual Tour &rarr;
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/tours/mumbai-lalbaug-ujjain-omkareshwar-ghrishneshwar-tour" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Mumbai (Lalbaug) to Ujjain, Omkareshwar &amp; Grishneshwar Tour &rarr;
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/tours/nashik-to-ujjain-omkareshwar-ghrishneshwar-tour" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Nashik to Ujjain, Omkareshwar &amp; Grishneshwar Tour &rarr;
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/tours/ujjain-omkareshwar-ghrishneshwar-jyotirlinga-tour" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Ujjain, Omkareshwar &amp; Grishneshwar Tri-Jyotirlinga Tour &rarr;
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h2 className="text-lg font-bold text-brand-blue-deep mb-2">
+                Helpful Ujjain Darshan Resources &amp; Comparisons
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 mb-4">
+                Plan your Mahakaleshwar Bhasma Aarti, dress code, and family trip cleanly:
+              </p>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <Link to="/resources/ujjain-mahakaleshwar-darshan-guide" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Ujjain Mahakaleshwar Darshan &amp; Bhasma Aarti Guide &rarr;
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/compare/ujjain-vs-kashi-vishwanath" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Ujjain Mahakaleshwar vs Kashi Vishwanath Comparison &rarr;
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/facts/jyotirlinga-facts" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    12 Jyotirlinga Geography &amp; Pilgrim Facts &rarr;
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/tour-packages-from-pune" className="font-semibold text-brand-blue-deep hover:text-brand-green-dark">
+                    Explore All Tour Packages from Pune &rarr;
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Final Call to Action Section (Light Theme) */}
       <section className="py-16 lg:py-24 bg-gradient-to-b from-brand-mist via-white to-slate-50 border-t border-slate-200/80 text-center relative overflow-hidden">
         {/* Subtle decorative background blur glow */}

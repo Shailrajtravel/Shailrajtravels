@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { createFileRoute, Link, notFound } from '@tanstack/react-router';
+import { createFileRoute, Link, notFound, redirect } from '@tanstack/react-router';
 import { generateSEO, generateHreflangLinks } from '@/backend/features/seo';
 import { blogPosts, blogAuthors } from '@/frontend/shared/data/blogs';
 import { Navbar } from '@/frontend/core/Navbar';
@@ -11,8 +11,12 @@ import { getCustomBlogsFn } from '@/backend/features/custom-blogs';
 
 export const Route = createFileRoute("/blog/category/$categorySlug")({
   loader: async ({ params }) => {
+    const rawSlug = (params.categorySlug || '').trim();
+    if (!rawSlug || rawSlug === '$categorySlug' || rawSlug === 'undefined' || rawSlug === 'null') {
+      throw redirect({ to: '/blog', statusCode: 301 });
+    }
     // Reconstruct category string from slug
-    const decodedSlug = params.categorySlug.replace(/-/g, " ").toLowerCase();
+    const decodedSlug = rawSlug.replace(/-/g, " ").toLowerCase();
 
     let customBlogs: any[] = [];
     try {
@@ -29,7 +33,9 @@ export const Route = createFileRoute("/blog/category/$categorySlug")({
     // Find matching posts
     const posts = combined.filter((p) => p.category.toLowerCase() === decodedSlug);
 
-    if (posts.length === 0) throw notFound();
+    if (posts.length === 0) {
+      throw redirect({ to: '/blog', statusCode: 301 });
+    }
 
     return {
       posts,

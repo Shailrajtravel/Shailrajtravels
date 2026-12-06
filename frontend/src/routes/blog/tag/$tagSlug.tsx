@@ -55,6 +55,7 @@ export const Route = createFileRoute("/blog/tag/$tagSlug")({
         description: `Explore our collection of articles tagged with ${tagName}. Discover travel tips, itineraries, and spiritual insights.`,
         canonicalUrl: `https://www.shailrajtravels.com/blog/tag/${tagName.toLowerCase().replace(/\s+/g, "-")}`,
         type: "website",
+        noIndex: true,
       }),
       links: [
         {

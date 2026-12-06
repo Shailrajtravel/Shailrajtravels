@@ -56,7 +56,7 @@ function MaharashtraTourPackagesPage() {
       duration: "2 or 3 Days",
       type: "Spiritual Pilgrimage",
       highlights: "Scripted traditional darshan order, senior citizen step assistance, verified vegetarian hotels.",
-      link: "/tours/pune-to-ashtavinayak-darshan",
+      link: "/ashtavinayak-yatra-from-pune",
     },
     {
       title: "Maharashtra 3 Jyotirlinga Darshan",
@@ -274,6 +274,21 @@ function MaharashtraTourPackagesPage() {
                 </div>
               </div>
             ))}
+          </div>
+
+          <div className="mt-8 p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-wrap gap-4 text-sm font-semibold text-brand-blue-deep">
+            <Link to="/blog/best-travels-in-pune-reddit-reviews" className="hover:text-brand-green-dark underline">
+              Best Travels in Pune Customer Reviews &amp; Insights
+            </Link>
+            <Link to="/facts/ashtavinayak-yatra-facts" className="hover:text-brand-green-dark underline">
+              Ashtavinayak Yatra Route Facts
+            </Link>
+            <Link to="/facts/jyotirlinga-facts" className="hover:text-brand-green-dark underline">
+              12 Jyotirlinga Directory
+            </Link>
+            <Link to="/resources/saptashrungi-vani-ropeway-guide" className="hover:text-brand-green-dark underline">
+              Saptashrungi Vani Ropeway Guide
+            </Link>
           </div>
         </section>
 

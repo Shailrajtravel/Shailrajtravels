@@ -12,7 +12,7 @@ export const Route = createFileRoute("/author/$authorSlug")({
     if (!params.authorSlug || params.authorSlug === '$authorSlug' || params.authorSlug === 'undefined') {
       throw redirect({ to: '/authors', statusCode: 301 });
     }
-    if (params.authorSlug === 'shailesh-raj') {
+    if (params.authorSlug === 'mayur-pati' || params.authorSlug === 'shailesh-raj') {
       throw redirect({ to: '/blog/author/mayur-patil', statusCode: 301 });
     }
     if (params.authorSlug === 'priya-deshmukh') {
