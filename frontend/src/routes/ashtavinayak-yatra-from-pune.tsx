@@ -37,7 +37,7 @@ export const Route = createFileRoute("/ashtavinayak-yatra-from-pune")({
     meta: generateSEO({
       title: "Ashtavinayak Yatra from Pune – Complete Tour Package",
       description:
-        "Book 2 Days / 1 Night Ashtavinayak Yatra from Pune in luxury AC Force Urbania. View 8 Ganpati temples, ~680 km route map, itinerary & package details.",
+        "Book 2D/1N Ashtavinayak Yatra from Pune in AC Force Urbania from ₹3,111/person (Group) or ₹24,000+/vehicle (Private). 8 temples, route map & itinerary.",
       canonicalUrl: "https://www.shailrajtravels.com/ashtavinayak-yatra-from-pune",
       ogImage: "https://www.shailrajtravels.com/images/ashtavinayak.jpg",
       ogImageAlt: "Ashtavinayak Yatra from Pune – Complete Tour Package by Shailraj Travels",
@@ -148,25 +148,31 @@ const ROUTE_LEGS = [
 
 const PACKAGE_RATES = [
   {
-    vehicle: "AC Force Urbania (Group / Per-Seat)",
-    capacity: "Per-Seat Booking",
+    option: "AC Force Urbania – Group Booking",
+    capacity: "Per-seat booking",
     duration: "2 Days / 1 Night",
-    rate: "Contact for Current Seat Offer",
-    bestFor: "Individual yatris, couples & small families joining our scheduled 2D/1N batch from Pune.",
+    price: "₹3,111 / Person",
+    sublabel: "Group Booking | Scheduled Departure",
+    isHighlighted: true,
+    bestFor: "Individuals, couples and small families joining a scheduled group tour.",
   },
   {
-    vehicle: "13-Seater Luxury AC Force Urbania",
-    capacity: "Up to 13 Passengers + Driver",
+    option: "13-Seater Luxury AC Urbania – Private",
+    capacity: "Up to 13 passengers + driver",
     duration: "2 Days / 1 Night",
-    rate: "₹24,000 – ₹28,000 (Charter)",
-    bestFor: "Private family groups seeking full doorstep pickup in Pune with reclining captain seats.",
+    price: "₹24,000–₹28,000 / Vehicle",
+    sublabel: "Private Charter | Exclusive Vehicle Booking",
+    isHighlighted: false,
+    bestFor: "Private family trips and small groups.",
   },
   {
-    vehicle: "17-Seater Luxury AC Force Urbania",
-    capacity: "Up to 17 Passengers + Driver",
+    option: "17-Seater Luxury AC Urbania – Private",
+    capacity: "Up to 17 passengers + driver",
     duration: "2 Days / 1 Night",
-    rate: "₹24,000 – ₹28,000 (Charter)",
-    bestFor: "Large joint families, housing societies & senior citizen mandals preferring wide aisle space.",
+    price: "Get Private Charter Quote",
+    sublabel: "Private Charter | Exclusive Vehicle Booking",
+    isHighlighted: false,
+    bestFor: "Large families, societies and group bookings.",
   },
 ];
 
@@ -177,9 +183,9 @@ const FAQS = [
       "The total road distance for the complete Ashtavinayak darshan from Pune circuit is approximately 650 km to 720 km (standard ~680 km loop), requiring 16 to 18 hours of driving. Shailraj Travels completes all 8 temples comfortably in our structured 2 Days / 1 Night AC Force Urbania tour package with an overnight halt at Ozar.",
   },
   {
-    question: "What vehicle is used for the 2-Day Ashtavinayak tour package from Pune?",
+    question: "What is the cost of the 2-Day Ashtavinayak tour package in Force Urbania?",
     answer:
-      "We operate strictly in Luxury AC Force Urbania vans (13 and 17 seater options), available for both per-seat group bookings and full private family charters. A private 2 Days / 1 Night AC Force Urbania charter ranges from ₹24,000 to ₹28,000 covering fuel, FASTag tolls, state taxes, and driver allowance.",
+      "Scheduled Group Booking starts at ₹3,111 per person for our 2 Days / 1 Night AC Force Urbania batch. For exclusive family trips, a Private 13-Seater AC Force Urbania charter costs ₹24,000 to ₹28,000 per vehicle (covering fuel, FASTag tolls, state taxes, and driver allowance). 17-seater private charter quotes are available on request.",
   },
   {
     question: "What is the sequence of all 8 Ganpati temples in Ashtavinayak Yatra?",
@@ -211,7 +217,7 @@ function AshtavinayakYatraFromPunePage() {
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
-    vehicle: "Luxury AC Force Urbania (Per-Seat Booking)",
+    vehicle: "AC Force Urbania – Group Booking (₹3,111 / Person)",
     duration: "2 Days / 1 Night Package",
     pickupArea: "",
     travelDate: "",
@@ -262,9 +268,9 @@ function AshtavinayakYatraFromPunePage() {
     offers: {
       "@type": "AggregateOffer",
       priceCurrency: "INR",
-      lowPrice: "24000",
+      lowPrice: "3111",
       highPrice: "28000",
-      offerCount: "2",
+      offerCount: "3",
       availability: "https://schema.org/InStock",
       url: "https://www.shailrajtravels.com/ashtavinayak-yatra-from-pune",
     },
@@ -392,15 +398,15 @@ function AshtavinayakYatraFromPunePage() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-semibold text-slate-600 mb-1">Tour Vehicle</label>
+                      <label className="block text-xs font-semibold text-slate-600 mb-1">Booking Option (AC Force Urbania)</label>
                       <select
                         value={formData.vehicle}
                         onChange={(e) => setFormData({ ...formData, vehicle: e.target.value })}
                         className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-brand-green outline-none"
                       >
-                        <option>Luxury AC Force Urbania (Per-Seat Booking)</option>
-                        <option>13-Seater AC Force Urbania (Private Group)</option>
-                        <option>17-Seater AC Force Urbania (Private Group)</option>
+                        <option>AC Force Urbania – Group Booking (₹3,111 / Person)</option>
+                        <option>13-Seater Luxury AC Urbania – Private (₹24,000–₹28,000 / Vehicle)</option>
+                        <option>17-Seater Luxury AC Urbania – Private (Private Charter Quote)</option>
                       </select>
                     </div>
 
@@ -516,7 +522,7 @@ function AshtavinayakYatraFromPunePage() {
                 <div className="text-xs uppercase tracking-wider text-slate-400 font-semibold">Dedicated Tour Vehicle</div>
                 <div className="text-2xl font-extrabold mt-1">AC Force Urbania</div>
                 <p className="text-xs text-slate-300 mt-1">
-                  13/17-seater luxury pushback recliners for our 2D / 1N yatra.
+                  Group seats from ₹3,111/person or Private Charter ₹24,000+/vehicle.
                 </p>
               </div>
             </div>
@@ -804,30 +810,84 @@ function AshtavinayakYatraFromPunePage() {
               2 Days / 1 Night Force Urbania Package &amp; Facilities
             </h2>
             <p className="mt-2 text-slate-600 text-sm md:text-base">
-              Available strictly in Luxury AC Force Urbania for our 2 Days / 1 Night circuit covering fuel, FASTag tolls, parking, and driver allowances.
+              Choose between individual <strong>Per-Person Group Seats</strong> or an exclusive <strong>Private Vehicle Charter</strong> in Luxury AC Force Urbania.
             </p>
           </div>
 
+          {/* Visual Group vs Private Distinction Banners */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+            <div className="rounded-2xl border-2 border-emerald-500 bg-emerald-50/70 p-5 flex items-center justify-between gap-4 shadow-xs">
+              <div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full">
+                  🟢 Group Booking • Scheduled Departure
+                </span>
+                <div className="text-2xl font-extrabold text-emerald-900 mt-1.5">
+                  ₹3,111 <span className="text-sm font-bold text-emerald-700">/ Person</span>
+                </div>
+                <p className="text-xs text-emerald-800/80 mt-0.5">
+                  Best for solo yatris, couples &amp; small families joining our 2D/1N batch
+                </p>
+              </div>
+              <a
+                href={quickWhatsAppUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shrink-0 transition-colors"
+              >
+                Book Seat &rarr;
+              </a>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 flex items-center justify-between gap-4 shadow-xs">
+              <div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-brand-blue-deep bg-slate-200/80 px-2.5 py-0.5 rounded-full">
+                  Private Charter • Exclusive Vehicle Booking
+                </span>
+                <div className="text-2xl font-extrabold text-brand-blue-deep mt-1.5">
+                  ₹24,000 onwards <span className="text-sm font-bold text-slate-600">/ Vehicle</span>
+                </div>
+                <p className="text-xs text-slate-600 mt-0.5">
+                  Charged per full 13/17-seater Urbania vehicle (not per person)
+                </p>
+              </div>
+              <a
+                href={quickWhatsAppUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2.5 rounded-xl bg-brand-blue-deep hover:bg-slate-900 text-white text-xs font-bold shrink-0 transition-colors"
+              >
+                Get Charter Quote &rarr;
+              </a>
+            </div>
+          </div>
+
           {/* Vehicle Rate Table */}
-          <div className="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden mb-8">
+          <div className="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden mb-3">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs sm:text-sm">
                 <thead className="bg-brand-blue-deep text-white">
                   <tr>
-                    <th className="p-4 font-bold">Force Urbania Option</th>
+                    <th className="p-4 font-bold">Booking Option</th>
                     <th className="p-4 font-bold">Capacity</th>
                     <th className="p-4 font-bold">Duration</th>
-                    <th className="p-4 font-bold">2D / 1N Package Rate</th>
-                    <th className="p-4 font-bold">Recommended For</th>
+                    <th className="p-4 font-bold">Pricing (2 Days / 1 Night)</th>
+                    <th className="p-4 font-bold">Best For</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
                   {PACKAGE_RATES.map((pkg, idx) => (
-                    <tr key={idx} className="hover:bg-slate-50">
-                      <td className="p-4 font-bold text-slate-900">{pkg.vehicle}</td>
+                    <tr key={idx} className={pkg.isHighlighted ? "bg-emerald-50/40 hover:bg-emerald-50/70" : "hover:bg-slate-50"}>
+                      <td className="p-4 font-bold text-slate-900">{pkg.option}</td>
                       <td className="p-4 text-slate-700">{pkg.capacity}</td>
                       <td className="p-4 font-semibold text-slate-800">{pkg.duration}</td>
-                      <td className="p-4 font-extrabold text-brand-green-dark">{pkg.rate}</td>
+                      <td className="p-4">
+                        <span className={`font-extrabold block ${pkg.isHighlighted ? "text-emerald-700 text-base" : "text-brand-blue-deep"}`}>
+                          {pkg.isHighlighted ? `🟢 ${pkg.price}` : pkg.price}
+                        </span>
+                        <span className="text-[11px] font-semibold text-slate-500 block mt-0.5">
+                          {pkg.sublabel}
+                        </span>
+                      </td>
                       <td className="p-4 text-slate-600">{pkg.bestFor}</td>
                     </tr>
                   ))}
@@ -835,6 +895,10 @@ function AshtavinayakYatraFromPunePage() {
               </table>
             </div>
           </div>
+
+          <p className="text-xs sm:text-sm text-slate-600 bg-amber-50/70 border border-amber-200 rounded-xl px-4 py-3 mb-8">
+            <strong className="text-amber-900">Important:</strong> The <strong>₹3,111</strong> price is <strong>per person</strong> for scheduled group bookings. Private Urbania charter pricing of <strong>₹24,000–₹28,000</strong> is charged <strong>per vehicle, not per person</strong>. Final pricing may vary depending on vehicle selection, travel date, and availability.
+          </p>
 
           {/* 6 Facilities Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
